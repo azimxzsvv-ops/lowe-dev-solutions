@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Pricing from "@/components/Pricing";
+import Portfolio from "@/components/Portfolio";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
@@ -17,6 +18,7 @@ const Index = () => {
       <Header onBooking={() => setBookingOpen(true)} />
       <Hero onBooking={() => setBookingOpen(true)} />
       <Services onBooking={() => setBookingOpen(true)} />
+      <Portfolio />
       <Pricing onBooking={() => setBookingOpen(true)} />
       <Testimonials />
       <FAQ />
