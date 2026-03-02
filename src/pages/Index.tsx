@@ -2,6 +2,7 @@ import { useState } from "react";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import About from "@/components/About";
 import Pricing from "@/components/Pricing";
 import Portfolio from "@/components/Portfolio";
 import Testimonials from "@/components/Testimonials";
@@ -17,6 +18,7 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Header onBooking={() => setBookingOpen(true)} />
       <Hero onBooking={() => setBookingOpen(true)} />
+      <About />
       <Services onBooking={() => setBookingOpen(true)} />
       <Portfolio />
       <Pricing onBooking={() => setBookingOpen(true)} />
