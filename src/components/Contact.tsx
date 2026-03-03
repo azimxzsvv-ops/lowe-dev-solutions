@@ -25,8 +25,12 @@ const Contact = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="text-xs font-mono text-primary uppercase tracking-widest">Contact</span>
-          <h2 className="text-3xl md:text-4xl font-bold mt-3 text-foreground">Let's Build Together</h2>
+          <span className="text-xs font-mono text-primary uppercase tracking-widest">
+            Contact
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold mt-3 text-foreground">
+            Let's Build Together
+          </h2>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
@@ -41,8 +45,13 @@ const Contact = () => {
                   <Mail size={18} className="text-primary" />
                 </div>
                 <div>
-                  <div className="text-sm font-medium text-foreground">Email</div>
-                  <a href="mailto:ryanlowe1255@outlook.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <div className="text-sm font-medium text-foreground">
+                    Email
+                  </div>
+                  <a
+                    href="mailto:ryanlowe1255@outlook.com"
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
                     ryanlowe1255@outlook.com
                   </a>
                 </div>
@@ -52,8 +61,13 @@ const Contact = () => {
                   <Phone size={18} className="text-primary" />
                 </div>
                 <div>
-                  <div className="text-sm font-medium text-foreground">Phone</div>
-                  <a href="tel:+19141500042" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <div className="text-sm font-medium text-foreground">
+                    Phone
+                  </div>
+                  <a
+                    href="tel:+19141500042"
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
                     +1 (914) 150-0042
                   </a>
                 </div>
@@ -63,8 +77,12 @@ const Contact = () => {
                   <MapPin size={18} className="text-primary" />
                 </div>
                 <div>
-                  <div className="text-sm font-medium text-foreground">Location</div>
-                  <p className="text-sm text-muted-foreground">Maple Valley, WA, United States</p>
+                  <div className="text-sm font-medium text-foreground">
+                    Location
+                  </div>
+                  <p className="text-sm text-muted-foreground">
+                    22414 SE 28ND CT, Maple Valley, WA 98038, United States
+                  </p>
                 </div>
               </div>
             </div>
@@ -91,7 +109,9 @@ const Contact = () => {
             className="space-y-4"
           >
             <div>
-              <label className="text-sm font-medium text-foreground mb-1.5 block">Name</label>
+              <label className="text-sm font-medium text-foreground mb-1.5 block">
+                Name
+              </label>
               <input
                 type="text"
                 value={form.name}
@@ -102,7 +122,9 @@ const Contact = () => {
               />
             </div>
             <div>
-              <label className="text-sm font-medium text-foreground mb-1.5 block">Email</label>
+              <label className="text-sm font-medium text-foreground mb-1.5 block">
+                Email
+              </label>
               <input
                 type="email"
                 value={form.email}
@@ -113,7 +135,9 @@ const Contact = () => {
               />
             </div>
             <div>
-              <label className="text-sm font-medium text-foreground mb-1.5 block">Message</label>
+              <label className="text-sm font-medium text-foreground mb-1.5 block">
+                Message
+              </label>
               <textarea
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
